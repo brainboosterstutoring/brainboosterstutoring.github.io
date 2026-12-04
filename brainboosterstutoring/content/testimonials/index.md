@@ -13,7 +13,7 @@ showWordCount: false
 
 {{< timeline >}}
 
-{{< timelineItem icon="star" header="Derrick" badge="Superprof" subheader="★★★★★" >}}
+{{< timelineItem icon="star" header="Derick" badge="Superprof" subheader="★★★★★" >}}
 Rhian has been an incredible tutor for my daughter over the years. She’s patient, encouraging, and has helped boost her confidence in English. Her supportive yet ambitious approach has truly paid off—we’ve seen real progress! I highly recommend Rhian to anyone looking for a dedicated and inspiring tutor.
 {{< /timelineItem >}}
 
