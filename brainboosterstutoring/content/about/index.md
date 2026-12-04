@@ -17,16 +17,28 @@ showEdit: false
 
 {{< figure src="tutoring_at_table.png" class="m-auto mt-6 max-w-prose" >}}
 
-Hi, I’m Rhian — a qualified teacher and experienced private tutor with a calm, patient, and structured approach to learning. I hold a degree in English and American Literature from the University of East Anglia (2:1, 2013) and a Primary PGCE from UCL.
+## Qualified Teacher | English Specialist | SEND-Experienced Tutor
+Hi, I'm Rhian, a qualified teacher and private tutor based in Ealing Common, West London. I have 13 years of experience in education, including 10 years of private tutoring, working with children and young people aged 3–18.
 
-Over the past twelve years, I’ve supported children from age 3 to 18 through one-to-one tuition, small group sessions, and classroom work. My background includes working as a teaching assistant and classroom teacher in both mainstream and SEND schools, where I developed a strong understanding of how to adapt lessons to different learning styles, needs, and personalities.
+I hold a BA (Hons) in English and American Literature from the University of East Anglia, a PGCE in Primary Education from UCL, Qualified Teacher Status (QTS) and a National Professional Qualification in Leading Literacy (NPQLL).
 
-I specialise in creating nurturing, inclusive learning environments where every student feels seen, heard, and capable—particularly those with additional needs such as ADHD, autism, and dyslexia. With five years’ experience supporting SEND learners, I know how to tailor lessons to build confidence, close learning gaps, and foster curiosity and self-belief.
+## My Experience
+My background spans mainstream schools, specialist SEND settings, alternative education provision and private tuition. I've worked as a teaching assistant, classroom teacher and outreach tutor, gaining extensive experience supporting learners with different abilities and educational needs.
 
-I tutor across the primary and secondary curriculum, covering phonics, SATs, entrance exams, GCSE revision, and essential skills in literacy, numeracy, reading, phonics, comprehension skills, grammar, and punctuation. Whether your child is catching up, preparing for exams, or simply needs a boost in confidence, I provide engaging, supportive lessons that meet them where they are.
+With over five years of SEND teaching experience, including supporting children with autism, ADHD and dyslexia, I understand the importance of adapting lessons to each individual.
 
-Education is about more than just academic results. It’s about building resilience, independence, and a love of learning. That’s why I work closely with parents with advice shared from school through reports to create a joined-up, collaborative approach that supports each child holistically.
+## My Approach
+I believe effective teaching begins with understanding how each child learns. My approach combines clear explanations, structured lessons and creativity to make learning accessible, engaging and enjoyable.
 
-Lessons are available online or in-person (based in W5, West London), and I hold an enhanced DBS certificate.
+I specialise in English and literacy through to GCSE, alongside Maths, Science and History up to Year 9, as well as 11+ preparation.
 
-If you’re looking for a tutor who leads with empathy, clarity, and a commitment to helping every child thrive—I’d love to hear from you.
+I aim to create a calm, encouraging learning environment where children feel confident asking questions, developing independence and making progress at their own pace.
+
+I also work closely with parents and carers to share progress and establish consistent support.
+
+## Get in Touch
+I offer one-to-one and small-group tuition, online and in person, and hold an enhanced DBS certificate.
+
+Contact me to discuss your child's learning needs.
+
+{{< button href="/contact/" >}}Contact Us{{< /button >}}  

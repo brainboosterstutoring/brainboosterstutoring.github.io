@@ -37,7 +37,6 @@ tags:
 slug: "art-secondary-ks3"
 authors:
   - "rhianpoole"
-showReadingTime: false
 showEdit: false
 showTableOfContents: true
 draft: false

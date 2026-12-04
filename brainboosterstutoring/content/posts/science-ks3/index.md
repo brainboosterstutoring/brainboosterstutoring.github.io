@@ -63,7 +63,6 @@ showEdit: false
 showTableOfContents: true
 draft: false
 showWordCount: false
-showReadingTime: false
 showDate: false
 ---
 
